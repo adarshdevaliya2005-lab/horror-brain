@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/*.db
+data/library.json
+data/library.tmp
+data/pages.jsonl
+data/facts.jsonl
+data/horror.csv
+_to_delete/
