@@ -1,6 +1,16 @@
 # Horror Brain
 
-Swipe through horror films. It learns your taste, reads your mood, and says why it picked each one.
+[![Tests](https://github.com/adarshdevaliya2005-lab/horror-brain/actions/workflows/tests.yml/badge.svg)](https://github.com/adarshdevaliya2005-lab/horror-brain/actions/workflows/tests.yml)
+
+Swipe through thousands of horror films from around the world. It learns your taste, goes looking in countries you haven't tried, and says why it picked each one.
+
+![A film card for The Wicker Man, with its scores, story and the reason it was picked](docs/card.jpg)
+
+| The Crypt, your watchlist | Rating a film |
+|---|---|
+| ![A grid of saved film posters](docs/crypt.jpg) | ![A five-star rating box with decimals](docs/rating.jpg) |
+
+## Controls
 
 - **Swipe right:** I like it
 - **Swipe left:** not for me
